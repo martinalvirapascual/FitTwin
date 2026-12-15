@@ -6,7 +6,7 @@ El contenido multimedia previsto incluye fotografías de las prendas y un vídeo
 
 ## Estado del proyecto
 
-FitTwin se desarrolla como parte del módulo de Programación Multimedia y Dispositivos Móviles (PMDM) de 2.º de DAM. Actualmente arranca la plantilla de Android en el emulador. Para la primera entrega están previstas tres pantallas navegables: Inicio, Mi armario y Probador.
+FitTwin se desarrolla como parte del módulo de Programación Multimedia y Dispositivos Móviles (PMDM) de 2.º de DAM. La primera entrega incluye tres pantallas navegables: Inicio, Mi armario y Probador. El armario y el probador muestran dos prendas de ejemplo.
 
 ## Tecnologías
 
@@ -27,7 +27,12 @@ FitTwin se desarrolla como parte del módulo de Programación Multimedia y Dispo
 
 3. Abre en Android Studio la carpeta `FitTwin` que se acaba de crear, la que contiene `settings.gradle.kts` y `gradlew.bat`. En Windows, usa una ruta sin tildes, como `C:\Proyectos\FitTwin`, para evitar el bloqueo de Gradle por la ruta.
 4. Espera a que termine la sincronización de Gradle. La primera sincronización necesita conexión a internet para descargar las dependencias.
-5. Selecciona un emulador o conecta un móvil con **Android 7.0 (API 24) o superior** y depuración USB activada. Elige la configuración `app` y pulsa **Run ▶**. En la versión inicial debe aparecer «Hello Android!».
+5. Selecciona un emulador o conecta un móvil con **Android 7.0 (API 24) o superior** y depuración USB activada. Elige la configuración `app` y pulsa **Run ▶**. Debe aparecer Inicio, desde donde puedes abrir Mi armario y Probador.
+
+## Documentación
+
+- [Arquitectura del proyecto](docs/ARQUITECTURA.md)
+- [Registro de uso de IA](docs/REGISTRO_IA.md)
 
 ## Próximas fases
 
